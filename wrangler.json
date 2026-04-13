@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "seu-guia-life",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "57c857c6-b668-49d0-b4f0-33bc58dca719",
+			"database_name": "seu-guia-life-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
